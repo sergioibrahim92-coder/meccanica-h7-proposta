@@ -62,3 +62,5 @@ footer{padding:36px var(--pad);display:flex;gap:40px;justify-content:space-betwe
 .pin .step{width:auto;left:12px;right:12px;top:auto;bottom:12px;padding:20px;transform:translateY(40px)}.pin .step.on{transform:none}.step p{margin-top:10px}.pin .step p{font-size:16px;line-height:1.45}.cap{left:var(--pad);right:var(--pad);font-size:12px}.pin .cap{left:0;right:0;bottom:var(--nt);max-width:none;background:var(--g);padding:8px var(--pad)}:root{--nt:52px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-height:560px) and (min-width:600px){.pin .step{padding:16px 20px;width:44vw;right:auto;left:var(--pad);bottom:12px}.pin .steps .step h3{font-size:26px}.pin .step p{font-size:14px;margin-top:6px}.big b{font-size:24px}h1{font-size:30px}.hero p{margin:10px 0 14px}.hero{padding-top:72px}.pin .cap{display:none}}
+
+.pin .capper{position:relative;z-index:1;margin-top:-60vh}

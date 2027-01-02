@@ -11,7 +11,7 @@ if(!rm&&window.Worker&&HTMLCanvasElement.prototype.transferControlToOffscreen){t
  const P=()=>{const r=line.getBoundingClientRect();return Math.min(1,Math.max(0,-r.top/(r.height-stage.clientHeight)))};
  d.documentElement.classList.add('pin');
  w.postMessage({cv:off,w:stage.clientWidth,h:stage.clientHeight,dpr,small,p:P()},[off]);
- const up=()=>{const p=P();w.postMessage({p});line.style.setProperty('--p',p);line.classList.toggle('gone',p>.09);line.classList.toggle('dark',p>.93);
+ const up=()=>{const p=P();w.postMessage({p});line.style.setProperty('--p',p);line.classList.toggle('gone',p>.09);line.classList.toggle('dark',p>2);
   steps.forEach((s,i)=>{const a=.13+i*.19;s.classList.toggle('on',p>=a&&p<a+.18)})};
  addEventListener('scroll',up,{passive:true});up();
  new ResizeObserver(()=>{w.postMessage({w:stage.clientWidth,h:stage.clientHeight});up()}).observe(stage);
